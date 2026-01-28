@@ -1,41 +1,16 @@
-.App {
+.app {
+  min-height: 100vh;
 }
 
-a{
-  text-decoration: none;
-  color: rgb(0, 183, 255);
+.card-title {
+  font-weight: 600;
 }
 
-.profile{
-  display: flex;
-  align-items: center;
+.table td,
+.table th {
+  vertical-align: middle;
 }
 
-.profile figure{
-  overflow: hidden;
-  border-radius: 50%;
-  width: 15rem;
-  height: 15rem;
-  display: flex;
-  align-items: center;
-  justify-content: center;
+.pagination .page-link {
+  cursor: pointer;
 }
-
-.repo-wrapper{
-  display: grid;
-  grid-template-columns: 50% 50%;
-  margin: .5rem 2rem;
-}
-
-.card{
-  border: 1px solid black;
-  margin: 10px;
-  padding: 5px;
-}
- .card p {
-  margin: 3px;
- }
-
- .card h2{
-  text-transform: capitalize;
- }
